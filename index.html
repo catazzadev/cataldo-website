@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cataldo Azzariti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ── Nav ──────────────────────────────── -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">CA</a>
+      <ul class="nav-links">
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#life">Life</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── Hero ─────────────────────────────── -->
+  <section id="hero" class="hero">
+    <div class="hero-text">
+      <p class="hero-eyebrow">Hello, I'm</p>
+      <h1 class="hero-name">Cataldo<br>Azzariti</h1>
+      <p class="hero-bio">
+        I love coding, exercising and community-building. Coding for work, exercising for myself, building communities for the world.
+      </p>
+      <a href="#experience" class="btn-primary">See my work</a>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-photo">
+        <img src="assets/img/20250907-MR-10.jpg" alt="Cataldo Azzariti" id="hero-img" />
+        <div class="photo-placeholder">Photo coming soon</div>
+      </div>
+      <div class="hero-photo-frame"></div>
+    </div>
+  </section>
+
+  <!-- ── Experience ────────────────────────── -->
+  <section id="experience" class="section">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <h2 class="section-title">Work Experience</h2>
+        <p class="section-sub">Tap a card to learn more</p>
+      </div>
+      <div class="cards-grid">
+
+        <!-- Card 1 -->
+        <div class="flip-card reveal" tabindex="0" role="button" aria-label="Experience card 1">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-tag">2021 — Present</span>
+              <div>
+                <h3 class="card-title">Staff Data Engineer</h3>
+                <p class="card-company">Tractable</p>
+              </div>
+              <p class="card-teaser">Powering the data behind AI-based insurance collision analysis.</p>
+              <span class="card-hint">Tap for more</span>
+            </div>
+            <div class="flip-card-back">
+              <span class="card-tag">2021 — Present</span>
+              <h3 class="card-title">Staff Data Engineer</h3>
+              <p>Architect and builder of the company Data Platform. Empowering researchers and analysts.</p>
+              <ul>
+                <li>Enabled 250M+ image datasets for model training and re-training. Built the company feature store.</li>
+                <li>Built the company context and data model</li>
+                <li>Managed data infrastructure and pipelines, and related cost budgets</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="flip-card reveal" tabindex="0" role="button" aria-label="Experience card 2">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-tag">2018 — 2021</span>
+              <div>
+                <h3 class="card-title">Data Engineering Manager</h3>
+                <p class="card-company">Publicis Sapient</p>
+              </div>
+              <p class="card-teaser">A data engineer, embedded in the data science department</p>
+              <span class="card-hint">Tap for more</span>
+            </div>
+            <div class="flip-card-back">
+              <span class="card-tag">2018 — 2021</span>
+              <h3 class="card-title">Data Engineering Manager</h3>
+              <p>Closely working with data scientists to create and publish models.</p>
+              <ul>
+                <li>Created a company-wide data science platform on cloud for a bank, taking care of the data aspect of the work</li>
+                <li>Moved a legacy batch transaction classification job to a real-time Dataflow pipeline, classifying 10k transactions per second</li>
+                <li>Performed NLP analysis on customer notes to predict system faults and mis-doings for a financial institution</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="flip-card reveal" tabindex="0" role="button" aria-label="Experience card 3">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-tag">2016 — 2018</span>
+              <div>
+                <h3 class="card-title">Associate</h3>
+                <p class="card-company">Oliver Wyman Labs</p>
+              </div>
+              <p class="card-teaser">A developer embedded in consulting forward-deployed teams.</p>
+              <span class="card-hint">Tap for more</span>
+            </div>
+            <div class="flip-card-back">
+              <span class="card-tag">2016 — 2018</span>
+              <h3 class="card-title">Associate</h3>
+              <p>Delivered a wide range of projects from machine learning to web applications.</p>
+              <ul>
+                <li>Lead developer of an IFRS9 provisioning engine, in Python, which lead to 20M+ GBP in sales</li>
+                <li>Helped a new digital bank decide on overall architecture, prototyping on AWS</li>
+                <li>Built a suite of advanced analytics and machine learning tools for a bank, to support front-office</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Life ──────────────────────────────── -->
+  <section id="life" class="section section-alt">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <h2 class="section-title">Beyond Work</h2>
+        <p class="section-sub">The things that make me, me</p>
+      </div>
+      <div class="hobbies-grid">
+
+        <!-- Midnight Runners -->
+        <div class="hobby-card reveal">
+          <div class="hobby-img-wrap">
+            <img src="assets/img/20231122-MIL-137.jpg" alt="Midnight Runners Milan" class="hobby-img" />
+            <div class="hobby-img-placeholder">📸 Photo coming soon</div>
+            <div class="hobby-gradient"></div>
+          </div>
+          <div class="hobby-body">
+            <span class="hobby-icon">🏃</span>
+            <h3>Midnight Runners Milan</h3>
+            <p>
+              Managing a running community that brings people together through movement,
+              city life, and connection. We run the streets of Milan after dark.
+            </p>
+            <a href="https://www.midnightrunners.com/cities/milan" target="_blank" rel="noopener" class="hobby-link">Visit MR Milan →</a>
+          </div>
+        </div>
+
+        <!-- Travelling -->
+        <div class="hobby-card reveal">
+          <div class="hobby-img-wrap">
+            <!-- TODO: add photo at assets/img/travel.jpg -->
+            <img src="assets/img/PXL_20260107_212858323.jpg" alt="Travelling" class="hobby-img" />
+            <div class="hobby-img-placeholder">📸 Photo coming soon</div>
+            <div class="hobby-gradient"></div>
+          </div>
+          <div class="hobby-body">
+            <span class="hobby-icon">✈️</span>
+            <h3>Travelling</h3>
+            <p>
+              Exploring new places, cultures, and perspectives. Every trip is a chance
+              to disconnect, discover, and return with a fresh point of view.
+            </p>
+            <a href="https://www.instagram.com/catazza/" target="_blank" rel="noopener" class="hobby-link">Instagram →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Contact / Footer ──────────────────── -->
+  <footer id="contact" class="footer">
+    <div class="footer-inner reveal">
+      <h2 class="footer-title">Get in touch</h2>
+      <p class="footer-sub">Let's connect and build something great.</p>
+      <a href="mailto:catazzadev@gmail.com" class="btn-primary">Say hello</a>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/cataldo-azzariti-55210a2a/?locale=en-US" target="_blank" rel="noopener">LinkedIn</a>
+        <!-- <a href="#" target="_blank" rel="noopener">GitHub</a> -->
+      </div>
+      <p class="footer-copy">© 2026 Cataldo Azzariti</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
